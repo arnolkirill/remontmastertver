@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ремонт Стиральных Машин — Тверь</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-content fade-in">
+        <h1>Ремонт стиральных машин<br>в Твери и Тверской области</h1>
+        <button id="openModal" class="btn">Оставить заявку</button>
+    </div>
+</header>
+
+<!-- УСЛУГИ -->
+<section class="services section">
+    <h2 class="section-title slide-up">Услуги</h2>
+    <div class="services-grid">
+        <div class="service-card fade-in">
+            <h3>Не сливает воду</h3>
+            <p>Диагностика и ремонт помпы, фильтра, датчиков.</p>
+        </div>
+        <div class="service-card fade-in">
+            <h3>Не крутит барабан</h3>
+            <p>Ремонт двигателя, ремня, модуля управления.</p>
+        </div>
+        <div class="service-card fade-in">
+            <h3>Не нагревает воду</h3>
+            <p>Замена ТЭНа, термодатчика, реле.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ЦЕНЫ -->
+<section class="prices section">
+    <h2 class="section-title slide-up">Цены</h2>
+    <div class="price-list fade-in">
+        <div class="price-item">
+            <span>Диагностика</span>
+            <strong>0 ₽</strong>
+        </div>
+        <div class="price-item">
+            <span>Замена ТЭНа</span>
+            <strong>1200–1800 ₽</strong>
+        </div>
+        <div class="price-item">
+            <span>Ремонт помпы</span>
+            <strong>1000–1500 ₽</strong>
+        </div>
+        <div class="price-item">
+            <span>Ремонт модуля</span>
+            <strong>1500–3500 ₽</strong>
+        </div>
+    </div>
+</section>
+
+<!-- ОТЗЫВЫ -->
+<section class="reviews section">
+    <h2 class="section-title slide-up">Отзывы</h2>
+    <div class="reviews-grid">
+        <div class="review-card fade-in">
+            <p>«Мастер приехал через 40 минут, быстро нашёл проблему. Машинка работает как новая!»</p>
+            <strong>— Анна</strong>
+        </div>
+        <div class="review-card fade-in">
+            <p>«Отличный сервис. Цена честная, всё объяснили и показали.»</p>
+            <strong>— Сергей</strong>
+        </div>
+        <div class="review-card fade-in">
+            <p>«Уже второй раз обращаюсь. Всегда быстро и качественно.»</p>
+            <strong>— Марина</strong>
+        </div>
+    </div>
+</section>
+
+<!-- МОДАЛЬНОЕ ОКНО -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span id="closeModal" class="close">&times;</span>
+        <h2>Оставить заявку</h2>
+
+        <form id="contactForm">
+            <input type="text" name="name" placeholder="Ваше имя" required>
+            <input type="tel" name="phone" placeholder="Телефон" required>
+            <textarea name="message" placeholder="Опишите проблему" required></textarea>
+            <button type="submit" class="btn">Отправить</button>
+        </form>
+
+        <p id="status"></p>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
